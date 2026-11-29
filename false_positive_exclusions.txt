@@ -17,12 +17,9 @@ Hubski
 Instapaper
 Linktree
 LushStories
-Minecraft
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
-Pychess
 Rarible
 Realmeye
 Reddit
@@ -33,6 +30,7 @@ Shelf
 SlideShare
 Splice
 Spotify
+Tenor
 Trakt
 TryHackMe
 Velomania
