@@ -17,9 +17,11 @@ Hubski
 Instapaper
 Linktree
 LushStories
+NICommunityForum
 ObservableHQ
 Odysee
 PCGamer
+Rajce.net
 Rarible
 Realmeye
 Reddit
@@ -30,7 +32,6 @@ Shelf
 SlideShare
 Splice
 Spotify
-Tenor
 Trakt
 TryHackMe
 Velomania
@@ -40,7 +41,6 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 mercadolivre
