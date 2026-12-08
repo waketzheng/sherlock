@@ -1,10 +1,9 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
+BabyRu
 Chatujme.cz
 Codolio
 Cracked Forum
@@ -16,8 +15,6 @@ Hashnode
 Hubski
 Instapaper
 Linktree
-LushStories
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -25,7 +22,6 @@ Rarible
 Realmeye
 Reddit
 ReverbNation
-RocketTube
 Scribd
 Shelf
 SlideShare
@@ -43,5 +39,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
