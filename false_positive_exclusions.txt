@@ -1,25 +1,27 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Carbonmade
 Championat
 Chatujme.cz
 Codolio
-DeviantArt
+Cracked Forum
 Discord.bio
 GaiaOnline
 GeeksforGeeks
 Hashnode
+Houzz
 Hubski
 Instapaper
 Linktree
 LushStories
-Minecraft
+Memrise
 ObservableHQ
 Odysee
 PCGamer
+Rajce.net
 Rarible
 Realmeye
 Reddit
@@ -44,4 +46,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
