@@ -3,16 +3,15 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Carbonmade
 Championat
 Chatujme.cz
 Codolio
 Cracked Forum
+DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
 Hashnode
-Houzz
 Hubski
 Instapaper
 Linktree
@@ -20,8 +19,8 @@ LushStories
 Memrise
 ObservableHQ
 Odysee
+OurDJTalk
 PCGamer
-Rajce.net
 Rarible
 Realmeye
 Reddit
@@ -31,6 +30,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
