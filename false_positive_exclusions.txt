@@ -12,7 +12,7 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-GitHub
+Gumroad
 Hashnode
 Hubski
 Instapaper
@@ -33,7 +33,6 @@ SlideShare
 Spotify
 TryHackMe
 Velomania
-Venmo
 Vero
 Wikipedia
 YandexMusic
@@ -44,6 +43,8 @@ hunting
 igromania
 interpals
 mercadolivre
+nnRU
 opennet
 phpRU
 social.tchncs.de
+xHamster
